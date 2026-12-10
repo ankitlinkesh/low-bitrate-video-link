@@ -1,0 +1,12 @@
+C | bicubic upscale        | PSNR 21.52 dB | LPIPS 0.4031 | (cpu/instant) | VRAM -
+C | run2 (current model)   | PSNR 21.12 dB | LPIPS 0.3494 | 8 ms/frame | VRAM -
+C | BasicVSR++             | PSNR 19.93 dB | LPIPS 0.3742 | 44 ms/frame | VRAM 566 MB | window keep 6 +-2
+C | RealBasicVSR           | PSNR 21.28 dB | LPIPS 0.3407 | 35 ms/frame | VRAM 438 MB | window keep 6 +-2
+B | bicubic upscale        | PSNR 25.67 dB | LPIPS 0.3850 | (cpu/instant) | VRAM -
+B | run2 (current model)   | PSNR 28.53 dB | LPIPS 0.2918 | 8 ms/frame | VRAM -
+B | BasicVSR++             | PSNR 27.58 dB | LPIPS 0.3764 | 175 ms/frame | VRAM 1875 MB | window keep 6 +-2
+B | RealBasicVSR           | PSNR 27.33 dB | LPIPS 0.3009 | 129 ms/frame | VRAM 1371 MB | window keep 6 +-2
+A | decoded clip, untouched | PSNR 29.91 dB | LPIPS 0.3717 | (cpu/instant) | VRAM -
+A | run2 (current model)   | PSNR 31.02 dB | LPIPS 0.3252 | 39 ms/frame | VRAM -
+A | BasicVSR++             | PSNR 29.70 dB | LPIPS 0.3738 | 4693 ms/frame | VRAM 7118 MB | window keep 6 +-2
+A | RealBasicVSR           | PSNR 29.11 dB | LPIPS 0.3243 | 4609 ms/frame | VRAM 5108 MB | window keep 6 +-2

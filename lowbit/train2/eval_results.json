@@ -1,0 +1,74 @@
+{
+ "aerial val (frames 500-589) | 30 kbps | bicubic": [
+  30.634958170033652,
+  0.6845046074689324
+ ],
+ "aerial val (frames 500-589) | 30 kbps | pretrained": [
+  29.416069307797468,
+  0.6529335175004002
+ ],
+ "aerial val (frames 500-589) | 30 kbps | fine-tuned": [
+  29.53373579776525,
+  0.6972261548866886
+ ],
+ "aerial val (frames 500-589) | 60 kbps | bicubic": [
+  32.09361251340427,
+  0.7351357086171744
+ ],
+ "aerial val (frames 500-589) | 60 kbps | pretrained": [
+  30.667149749507463,
+  0.7159427975286959
+ ],
+ "aerial val (frames 500-589) | 60 kbps | fine-tuned": [
+  30.780544032814216,
+  0.7486440500816747
+ ],
+ "football test (frames 100-140) | 30 kbps | bicubic": [
+  30.396155192672328,
+  0.7842333042223365
+ ],
+ "football test (frames 100-140) | 30 kbps | pretrained": [
+  30.277833350304107,
+  0.7995234286134261
+ ],
+ "football test (frames 100-140) | 30 kbps | fine-tuned": [
+  28.70938678516585,
+  0.8003712727884138
+ ],
+ "football test (frames 100-140) | 60 kbps | bicubic": [
+  34.651447442803004,
+  0.8280376271437672
+ ],
+ "football test (frames 100-140) | 60 kbps | pretrained": [
+  32.65359615599025,
+  0.8437618515597102
+ ],
+ "football test (frames 100-140) | 60 kbps | fine-tuned": [
+  31.115306449674186,
+  0.8522923035219147
+ ],
+ "survival | 30 kbps | bicubic": [
+  0.037037037037037035,
+  34
+ ],
+ "survival | 30 kbps | pretrained": [
+  0.053497942386831275,
+  68
+ ],
+ "survival | 30 kbps | fine-tuned": [
+  0.06378600823045268,
+  52
+ ],
+ "survival | 60 kbps | bicubic": [
+  0.1646090534979424,
+  114
+ ],
+ "survival | 60 kbps | pretrained": [
+  0.37037037037037035,
+  297
+ ],
+ "survival | 60 kbps | fine-tuned": [
+  0.2880658436213992,
+  192
+ ]
+}

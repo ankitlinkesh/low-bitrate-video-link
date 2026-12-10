@@ -1,0 +1,18 @@
+outputs ready
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING NMS time limit 2.050s exceeded
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+
+clip hw_60, 100 frames, detector conf 0.30. Reference detections on the ground truth: 1524 (15.2 per frame)
+
+method                          found     recall     extras
+ground truth (reference)         1524     100.0%          0
+received, bicubic                 118       7.2%          8
+stock model                       955      58.3%         67
+run2 (our fine-tune)              890      56.0%         37
+BasicVSR++                        493      29.3%         47
+RealBasicVSR                      428      26.8%         19

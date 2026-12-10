@@ -1,0 +1,17 @@
+outputs ready
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+
+clip hw_40, 100 frames, detector conf 0.30. Reference detections on the ground truth: 1524 (15.2 per frame)
+
+method                          found     recall     extras
+ground truth (reference)         1524     100.0%          0
+received, bicubic                  70       4.0%          9
+stock model                       650      39.6%         46
+run2 (our fine-tune)              679      42.3%         34
+BasicVSR++                        395      23.4%         39
+RealBasicVSR                      244      15.0%         15

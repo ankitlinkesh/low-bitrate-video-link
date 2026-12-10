@@ -1,0 +1,4 @@
+B | bicubic upscale        | PSNR 25.20 dB | LPIPS 0.4107 | (cpu/instant) | VRAM -
+B | run2 (current model)   | PSNR 27.81 dB | LPIPS 0.3221 | 7 ms/frame | VRAM -
+B | BasicVSR++             | PSNR 26.81 dB | LPIPS 0.4012 | 174 ms/frame | VRAM 1875 MB | window keep 6 +-2
+B | RealBasicVSR           | PSNR 26.46 dB | LPIPS 0.3298 | 127 ms/frame | VRAM 1371 MB | window keep 6 +-2
